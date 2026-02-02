@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trusted Clients • Portfolio</title>
+  <meta name="description" content="Collaborations by category." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-trusted">
+  <div class="bg-grid"></div>
+
+  <main class="trusted-page-wrap">
+    <div class="container container--wide">
+      <div class="trusted-topbar">
+        <a class="back-link" href="index.html#trusted" aria-label="Back to home">
+          <span aria-hidden="true">←</span>
+          Back
+        </a>
+
+        <nav class="trusted-tabs" id="trustedTabs" aria-label="Trusted categories"></nav>
+      </div>
+
+      <section class="trusted-hero" aria-label="Trusted category hero">
+        <h1 id="trustedTitle">Trusted By</h1>
+        <p id="trustedDesc">Browse collaborations by category.</p>
+      </section>
+
+      <section id="trustedContent" aria-label="Trusted content">
+        <div class="trusted-layout">
+          <article class="big-client" id="trustedBig"></article>
+          <div class="sub-grid" id="trustedSub"></div>
+        </div>
+
+        <div class="bottom-grid" id="trustedBottom" aria-label="More clients"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="trusted.js"></script>
+</body>
+</html>

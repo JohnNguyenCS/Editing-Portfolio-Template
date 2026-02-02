@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Template</title>
+  <meta name="description" content="A showcase of my work and services." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-grid"></div>
+
+  <header class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a class="brand" href="#home" aria-label="Home">
+          <span class="brand-dot"></span>
+          <span>PORTFOLIO</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="#home"><span class="nav-txt">HOME</span></a>
+          <a class="nav-link" href="#portfolio"><span class="nav-txt">WORK</span></a>
+          <a class="nav-link" href="#services"><span class="nav-txt">SERVICES</span></a>
+          <a class="nav-link" href="#about-contact"><span class="nav-txt">CONTACT</span></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container">
+      <div class="hero-center">
+        <div class="pill-top">✦ Professional Role</div>
+
+        <div class="hero-rule" aria-hidden="true"></div>
+        <h1>Creative Portfolio</h1>
+        <div class="hero-rule hero-rule--soft" aria-hidden="true"></div>
+
+        <p class="hero-sub">Helping brands and creators achieve their goals through high-quality work.</p>
+
+        <div class="hero-stats" aria-label="Key stats">
+          <div class="stat">
+            <div class="num">000+</div>
+            <div class="lbl">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="num">00M+</div>
+            <div class="lbl">Reach</div>
+          </div>
+          <div class="stat">
+            <div class="num">00+</div>
+            <div class="lbl">Clients</div>
+          </div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 40px; display: flex; gap: 16px; justify-content: center;">
+          <a class="btn btn-primary" href="#portfolio">View Work</a>
+          <a class="btn" href="#about-contact">Contact Me</a>
+        </div>
+
+        <a class="scroll-cue" href="#trusted" aria-label="Scroll to content">
+          <span class="scroll-text">SCROLL</span>
+          <span class="scroll-arrow" aria-hidden="true">⌄</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <section id="trusted" class="trusted-wrap">
+    <div class="container container--wide">
+      <div class="section-head">
+        <h2>Trusted Clients</h2>
+        <p class="lead">Collaborations with industry leaders.</p>
+      </div>
+
+      <div class="trusted-hub" aria-label="Trusted categories">
+        <div class="trusted-hub-head">
+          <div class="kicker">Select Category</div>
+          <div class="trusted-hub-actions">
+            <a class="btn btn-primary btn-sm" href="trusted.html">View All Clients</a>
+          </div>
+        </div>
+
+        <div class="trusted-cats-grid" id="trustedCatsMain" aria-label="Main categories"></div>
+        <div class="trusted-cats-grid trusted-cats-grid--mini" id="trustedCatsMore" aria-label="More categories"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Selected Works</div>
+        <h2>Portfolio</h2>
+        <p class="lead">A selection of my best projects.</p>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid" aria-label="Portfolio projects"></div>
+
+      <div class="fanpage-grid">
+        <div class="fanpage-card">
+          <div class="fp-logo">
+            <img src="https://placehold.co/100x100/222/fff?text=Logo" alt="Logo">
+          </div>
+          <div class="fp-info">
+            <div class="fp-header">
+              <h3>Client Name</h3>
+              <div class="fp-platforms"><span class="fp-icon">★</span></div>
+            </div>
+            <div class="fp-stats">
+              <div class="fp-stat"><strong>0.0M+</strong><span>Views</span></div>
+              <div class="fp-stat"><strong>000K</strong><span>Likes</span></div>
+              <div class="fp-stat"><strong>00K</strong><span>Follows</span></div>
+              <div class="fp-stat"><strong style="color: #fff;">Top</strong><span>Rank</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fanpage-card">
+          <div class="fp-logo">
+            <img src="https://placehold.co/100x100/333/fff?text=Logo" alt="Logo">
+          </div>
+          <div class="fp-info">
+            <div class="fp-header">
+              <h3>Client Name</h3>
+              <div class="fp-platforms"><span class="fp-icon">★</span></div>
+            </div>
+            <div class="fp-stats">
+              <div class="fp-stat"><strong>0.0M+</strong><span>Views</span></div>
+              <div class="fp-stat"><strong>000K</strong><span>Likes</span></div>
+              <div class="fp-stat"><strong>00K</strong><span>Follows</span></div>
+              <div class="fp-stat"><strong style="color: #fff;">Top</strong><span>Rank</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">What I Do</div>
+        <h2>Services</h2>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="icon" aria-hidden="true">A</div>
+          <h3>Service One</h3>
+          <ul>
+            <li>Service Feature 1</li>
+            <li>Service Feature 2</li>
+            <li>Service Feature 3</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="icon" aria-hidden="true">B</div>
+          <h3>Service Two</h3>
+          <ul>
+            <li>Service Feature 1</li>
+            <li>Service Feature 2</li>
+            <li>Service Feature 3</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>Service Three</h3>
+          <ul>
+            <li>Service Feature 1</li>
+            <li>Service Feature 2</li>
+            <li>Service Feature 3</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about-contact">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Get In Touch</div>
+        <h2>About & Contact</h2>
+      </div>
+
+      <div class="split-layout">
+        <div class="about-side">
+          <p class="about-lead">
+            I’m <span class="highlight">Your Name</span>. I specialize in creating high-quality digital experiences.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+          <div class="about-stats-row">
+            <div class="a-stat">000+ Projects</div>
+            <div class="a-stat">00M+ Views</div>
+            <div class="a-stat">00+ Clients</div>
+          </div>
+        </div>
+
+        <div class="contact-side">
+          <div class="contact-card">
+            <h3 class="card-title">Let's Work Together</h3>
+            <form id="contactForm">
+              <div class="input-group">
+                <label>Name</label>
+                <input name="name" type="text" placeholder="Your Name" required>
+              </div>
+              <div class="input-group">
+                <label>Email</label>
+                <input name="email" type="email" placeholder="email@example.com" required>
+              </div>
+              <div class="input-group">
+                <label>Project Type</label>
+                <select name="projectType">
+                  <option>Service A</option>
+                  <option>Service B</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label>Message</label>
+                <textarea name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>© <span id="year"></span> Your Name. All rights reserved.</div>
+        <div class="social" aria-label="Social links">
+          <a href="#" target="_blank" rel="noreferrer">Platform 1</a>
+          <a href="#" target="_blank" rel="noreferrer">Platform 2</a>
+          <a href="#" target="_blank" rel="noreferrer">Platform 3</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <div id="formStatus" class="status-popup" aria-hidden="true">
+    <p id="statusText"></p>
+    <button onclick="this.parentElement.classList.remove('show')" class="status-close">✕</button>
+  </div>
+</body>
+</html>
